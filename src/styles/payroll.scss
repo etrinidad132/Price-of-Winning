@@ -11,6 +11,8 @@ $sky-blue: #57C4E5;
 
 #payroll {
     justify-self: center;
+    width: 100%;
+    max-width: 1400px;
 }
 
 .logo-buttons {
@@ -24,9 +26,9 @@ $sky-blue: #57C4E5;
 }
 
 .logo-chart {
-    height: 1000px;
     display: grid;
-    grid-template-rows: 100px 680px 100px;
+    grid-gap: 20px;
+    padding: 60px 0;
 
     button {
         color: $gun-metal;
@@ -70,4 +72,19 @@ text {
 .Line {
     color: crimson;
     background-color: crimson;
+}
+@media (max-width: 900px) {
+    // keep the chart readable: scroll sideways instead of shrinking the labels
+    .payroll-container {
+        overflow-x: auto;
+    }
+
+    #payroll {
+        min-width: 1000px;
+    }
+
+    .logo-buttons {
+        grid-template-columns: repeat(2, auto);
+        grid-gap: 12px;
+    }
 }

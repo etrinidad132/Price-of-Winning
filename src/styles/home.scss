@@ -1,4 +1,6 @@
-@import "reset", "lines", "payroll";
+@use "reset";
+@use "lines";
+@use "payroll";
 
 $gun-metal: #212738;
 $bitter-red: #F97068;
@@ -38,7 +40,7 @@ $sky-blue-opaq: rgba(87, 196, 229, 0.397);
 }
 
 .parallax {
-  background-image: url("https://etrinidad132.github.io/Price-of-Winning/images/whitebackground.jpg");
+  background-image: url("../images/whitebackground.jpg");
   min-height: 493px;
   background-attachment: fixed;
   background-position: center;
@@ -157,4 +159,26 @@ $sky-blue-opaq: rgba(87, 196, 229, 0.397);
 .points {
   display: grid;
   grid-gap: 12px;
+}
+
+// Small screens
+@media (max-width: 900px) {
+  .info-title {
+    font-size: 56px;
+  }
+
+  .description {
+    width: auto;
+  }
+
+  .author {
+    height: auto;
+    grid-template-columns: 1fr;
+    padding: 40px 6%;
+    grid-gap: 30px;
+  }
+
+  .author-info p {
+    width: auto;
+  }
 }

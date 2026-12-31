@@ -1,41 +1,17 @@
 {
-  "name": "js_project_skeleton",
-  "version": "1.0.0",
-  "description": "skeleton for new JS project",
-  "main": "index.js",
-  "browserslist": [
-    "last 1 version",
-    "> 1%",
-    "maintained node versions",
-    "not dead"
-  ],
+  "name": "price-of-winning",
+  "version": "2.0.0",
+  "private": true,
+  "description": "D3 visualization of 2019 MLB payrolls and cost per win",
   "scripts": {
-    "start": "webpack-dev-server --config webpack.dev.js",
-    "webpack:watch": "webpack --watch --config webpack.dev.js",
-    "webpack:build": "webpack --config webpack.prod.js  --optimize-minimize"
+    "build": "sass --style=compressed src/styles/index.scss dist/main.css",
+    "watch": "sass --watch src/styles/index.scss dist/main.css",
+    "start": "http-server . -o"
   },
-  "author": "mrcjbradley",
+  "author": "Edward Trinidad",
   "license": "ISC",
-  "dependencies": {},
   "devDependencies": {
-    "@babel/core": "^7.9.0",
-    "@babel/plugin-proposal-optional-chaining": "^7.7.5",
-    "@babel/preset-env": "^7.9.5",
-    "autoprefixer": "^9.7.6",
-    "babel-loader": "^8.1.0",
-    "css-loader": "^3.5.3",
-    "fibers": "^4.0.3",
-    "file-loader": "^5.1.0",
-    "mini-css-extract-plugin": "^0.8.2",
-    "node-sass": "^4.14.0",
-    "postcss-loader": "^3.0.0",
-    "sass": "^1.26.5",
-    "sass-loader": "^8.0.2",
-    "style-loader": "^1.2.0",
-    "url-loader": "^3.0.0",
-    "webpack": "^4.43.0",
-    "webpack-cli": "^3.3.11",
-    "webpack-dev-server": "^3.10.3",
-    "webpack-merge": "^4.2.2"
+    "http-server": "^14.1.1",
+    "sass": "^2.3.0"
   }
 }
